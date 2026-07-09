@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "KampusMarket",
+    "slug": "kampusmarket",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#4F46E5"
+    },
+    "android": {
+      "package": "com.kampusmarket.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#4F46E5"
+      }
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kampusmarket.app"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
